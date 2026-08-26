@@ -92,6 +92,7 @@ sections:
       title: 'Recent News'
       subtitle: ''
       text: |-
+        - <span style="background-color:#BA8E23; color:white; padding:2px 6px; border-radius:4px; font-weight:bold;"><ins>Service</ins></span> **10 Feb, 2026**: Raihan will serve as a Graduate Teaching Assistant for CS 1114 - Introduction to Software Design Course.
         - <span style="background-color:#BA8E23; color:white; padding:2px 6px; border-radius:4px; font-weight:bold;"><ins>Service</ins></span> **10 Feb, 2026**: Raihan has been accepted as a Student Volunteer for EACL 2026 (The 19th Conference of the European Chapter of the Association for Computational Linguistics) and will serve on-site in Rabat, Morocco.
         - <span style="background-color:#008000; color:white; padding:2px 6px; border-radius:4px; font-weight:bold;"><ins>Award</ins></span> **4 Feb, 2026**: Raihan has been awarded financial support from the Virginia Tech Computer Science Department and will serve as a full-time Graduate Research/Teaching Assistant during his doctoral studies.
         - <span style="background-color:#d73a49; color:white; padding:2px 6px; border-radius:4px; font-weight:bold;"><ins>News</ins></span> **Feb 3, 2026**: Raihan has been admitted to Direct PhD program at Virginia Tech Department of Computer Science! Starting Fall 2026.

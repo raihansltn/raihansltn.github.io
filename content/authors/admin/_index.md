@@ -205,3 +205,5 @@ awards:
 Hi there, I'm Raihan! A PhD student at [Virginia Tech Department of Computer Science](https://cs.vt.edu/) under advisement of [Dr. Peng Gao](https://people.cs.vt.edu/penggao/).
 
 I'm also currently conducting research as a Graduate Researcher for [Virginia Tech Security and Intelligence Laboratory](https://people.cs.vt.edu/penggao/lab.html), working on ML-assisted threat intelligence analysis.
+
+For CS 1114 students, please join my office hours at McBryde Hall 224 on Wednesdays and Derring Hall 1014 on Thursdays. Kindly check the MyDigitalHand (MDH) platform for any updates or schedule changes. For assistance outside of office hours, please reach out to me via email.
