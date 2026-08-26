@@ -17,7 +17,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: My CV
-        url: uploads\resume.pdf
+        url: https://raihansltn.github.io/uploads/resume.pdf
     design:
       color: white
       background:
